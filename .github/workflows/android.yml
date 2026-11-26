@@ -25,7 +25,7 @@ jobs:
         uses: android-actions/setup-android@v3
 
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: run: gradle -p QX_AI_BOT_Android_Starter :app:assembleDebug
         with:
           gradle-version: '8.9'
 
